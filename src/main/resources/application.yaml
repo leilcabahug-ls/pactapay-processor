@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: pactapay-processor
+
+server:
+  servlet:
+    context-path: /processor
+
+adyen:
+  api-key:
+    default: ${ADYEN_API_KEY}
+    payments: ${ADYEN_API_KEY_PAYMENTS}
+    transfers: ${ADYEN_API_KEY_TRANSFERS}
+  username:
+    default: ${ADYEN_USERNAME}
+    balance: ${ADYEN_USERNAME_BALANCE}
